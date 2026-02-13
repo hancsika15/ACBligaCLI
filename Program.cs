@@ -32,8 +32,8 @@ internal class Program
         Console.WriteLine($"3.feladat: Real Madrid: Hazai: {f31}, Idegen: {f32}");
 
         //4.feladat
-        var f4 = meccsek.Where(m => m.hazaiPont == m.idegenPont).Count();
-        Console.WriteLine($"4.feladat: Volt döntetlen? { (f4 == 0 ? "nem" : "igen")} ");
+        var f4 = meccsek.Any(m => m.hazaiPont == m.idegenPont);
+        Console.WriteLine($"4.feladat: Volt döntetlen? { (f4  ? "Igen" : "Nem")} ");
 
         //5.feladat
         var f5 = meccsek.Where(m => 
